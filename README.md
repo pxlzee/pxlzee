@@ -9,26 +9,43 @@ Prinsipnya sederhana: bikin, uji, baru pamer. Kalau belum jalan, ya belum selesa
 🌐 Portfolio: **[alfarizzi.cloud](https://alfarizzi.cloud)**
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
+  <img src="assets/stats.svg" alt="12 eksperimen di lab, 100+ tes lokal tertulis, 5 proyek unggulan" width="100%">
 </p>
-
-## Lagi ngapain?
-
-- 🧪 **[pxlzee-lab](https://github.com/pxlzee/pxlzee-lab)** — eksperimen harian yang benar-benar dijalankan dan diuji, bukan commit pengisi. Isinya antara lain IoU + Non-Maximum Suppression, average precision & mAP, konverter format bounding box, dan k-means anchor box YOLO, semuanya Python murni tanpa dependensi.
-- 📊 **DataInsight Web** — aplikasi EDA tanpa kode: unggah CSV/Excel, langsung dapat statistik deskriptif, visualisasi interaktif, dan korelasi Pearson.
-- 🏗️ **[ATTIX Tensile](https://attixtensile.my.id)** — website perusahaan membrane/tensile structure, dari desain sampai live.
-- 🧾 **B-Rate** — aplikasi akuntansi offline-first untuk UMKM.
-- 👁️ Riset computer vision: deteksi penyakit daun pakai YOLO, plus identifikasi kemasan obat untuk pengguna tunanetra (YOLOv8 + OCR + text-to-speech).
-
-## Tools yang sering dipakai
 
 <p align="center">
-  <img src="assets/skills.svg" alt="Python, TypeScript, Next.js, YOLO, SQLite, Docker" width="560">
+  <img src="assets/header-projects.svg" alt="Lagi ngapain?" width="100%">
 </p>
 
-## Di luar ngoding
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/pxlzee/pxlzee-lab"><img src="assets/card-lab.svg" alt="pxlzee-lab — eksperimen harian teruji: IoU/NMS, mAP, bbox converter, anchor k-means" width="100%"></a></td>
+    <td width="50%"><img src="assets/card-datainsight.svg" alt="DataInsight Web — EDA tanpa kode, statistik dan visualisasi interaktif" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://attixtensile.my.id"><img src="assets/card-attix.svg" alt="ATTIX Tensile — website membrane/tensile structure, live" width="100%"></a></td>
+    <td width="50%"><img src="assets/card-brate.svg" alt="B-Rate — aplikasi akuntansi offline-first untuk UMKM" width="100%"></td>
+  </tr>
+</table>
 
-Divisi Kominfo di HMTI (Himpunan Mahasiswa Teknik Informatika) Universitas Nusa Putra, dua periode kepengurusan. Sisanya: belajar editing video dan sesekali bikin motion graphic.
+<p align="center">
+  <img src="assets/card-cv.svg" alt="Riset computer vision — deteksi penyakit daun YOLO, identifikasi kemasan obat YOLOv8 + OCR + TTS" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/header-tools.svg" alt="Tools andalan" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/tools-marquee.svg" alt="Python, TypeScript, Next.js, YOLO, SQLite, Docker" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/header-outside.svg" alt="Di luar ngoding" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/outside.svg" alt="HMTI Kominfo dua periode, editing video dan motion graphic" width="100%">
+</p>
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%">

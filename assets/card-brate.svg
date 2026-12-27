@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270" role="img" aria-label="B-Rate, akuntansi offline-first UMKM"><title>B-Rate, akuntansi offline-first UMKM</title><defs><style>.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.dash{stroke-dasharray:7 7;animation:dash 1.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-28}}
+.scan{animation:scan 3.6s ease-in-out infinite}
+@keyframes scan{0%,100%{transform:translateX(0)}50%{transform:translateX(150px)}}
+.float{animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171717"/><stop offset="1" stop-color="#0c0c0c"/></linearGradient></defs><rect width="480" height="270" rx="22" fill="url(#bg)" stroke="#333"/>
+<rect x="0" y="0" width="480" height="6" rx="3" fill="#d92b26"/>
+<g class="sans"><text x="34" y="58" font-size="30" font-weight="800" fill="#f7f7f2">🧾 B-Rate</text><text x="34" y="150" font-size="19" fill="#c9c9c4">Aplikasi akuntansi offline-first</text><text x="34" y="177" font-size="19" fill="#c9c9c4">untuk UMKM — tetap jalan</text><text x="34" y="204" font-size="19" fill="#c9c9c4">tanpa internet.</text><rect x="34" y="222" width="98" height="28" rx="14" fill="#1f1f1f" stroke="#3d3d3d"/><text x="83.0" y="241" font-size="14" fill="#e8e8e3" text-anchor="middle">Aplikasi</text><rect x="142" y="222" width="58" height="28" rx="14" fill="#1f1f1f" stroke="#3d3d3d"/><text x="171.0" y="241" font-size="14" fill="#e8e8e3" text-anchor="middle">UMKM</text></g><g><rect x="330" y="26" width="112" height="96" rx="12" fill="#f5f2e9"/>
+<g stroke="#b9b3a4" stroke-width="3" stroke-linecap="round"><line x1="346" y1="52" x2="420" y2="52"/><line x1="346" y1="72" x2="402" y2="72"/><line x1="346" y1="92" x2="414" y2="92"/></g>
+<circle cx="424" cy="104" r="17" fill="#d92b26"/><path d="M416 104 l6 6 l11 -12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="pulse"/></g></svg>

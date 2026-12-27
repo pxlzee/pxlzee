@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-label="Tools: Python, TypeScript, Next.js, YOLO, SQLite, Docker"><title>Tools: Python, TypeScript, Next.js, YOLO, SQLite, Docker</title><defs><style>.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.dash{stroke-dasharray:7 7;animation:dash 1.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-28}}
+.scan{animation:scan 3.6s ease-in-out infinite}
+@keyframes scan{0%,100%{transform:translateX(0)}50%{transform:translateX(150px)}}
+.float{animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171717"/><stop offset="1" stop-color="#0c0c0c"/></linearGradient></defs><rect width="1000" height="120" rx="22" fill="#0c0c0c" stroke="#333"/>
+<defs><clipPath id="clip"><rect x="2" y="2" width="996" height="116" rx="20"/></clipPath></defs>
+<g clip-path="url(#clip)"><g><g transform="translate(0,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">Py</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">Python</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">eksperimen &amp; CV</text></g><g transform="translate(290,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">TS</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">TypeScript</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">web app</text></g><g transform="translate(580,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">N</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">Next.js</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">full-stack</text></g><g transform="translate(870,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">Y</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">YOLO</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">deteksi objek</text></g><g transform="translate(1160,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">DB</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">SQLite</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">data lokal</text></g><g transform="translate(1450,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">🐳</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">Docker</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">deploy rapi</text></g><g transform="translate(1740,0)"><g transform="translate(0,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">Py</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">Python</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">eksperimen &amp; CV</text></g><g transform="translate(290,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">TS</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">TypeScript</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">web app</text></g><g transform="translate(580,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">N</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">Next.js</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">full-stack</text></g><g transform="translate(870,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">Y</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">YOLO</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">deteksi objek</text></g><g transform="translate(1160,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">DB</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">SQLite</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">data lokal</text></g><g transform="translate(1450,18)"><rect width="270" height="84" rx="18" fill="#161616" stroke="#3a3a3a"/>
+<circle cx="42" cy="42" r="26" fill="#d92b26"/><text x="42" y="50" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" class="sans">🐳</text>
+<text x="82" y="40" font-size="23" font-weight="800" fill="#f7f7f2" class="sans">Docker</text>
+<text x="82" y="66" font-size="16" fill="#a9a9a2" class="sans">deploy rapi</text></g></g>
+<animateTransform attributeName="transform" type="translate" from="0 0" to="-1740 0" dur="22s" repeatCount="indefinite"/></g></g></svg>

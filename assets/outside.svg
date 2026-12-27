@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" width="1000" height="190" role="img" aria-label="Di luar ngoding: HMTI Kominfo dua periode, editing video dan motion graphic"><title>Di luar ngoding: HMTI Kominfo dua periode, editing video dan motion graphic</title><defs><style>.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.dash{stroke-dasharray:7 7;animation:dash 1.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-28}}
+.scan{animation:scan 3.6s ease-in-out infinite}
+@keyframes scan{0%,100%{transform:translateX(0)}50%{transform:translateX(150px)}}
+.float{animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171717"/><stop offset="1" stop-color="#0c0c0c"/></linearGradient></defs><rect width="1000" height="190" rx="22" fill="url(#bg)" stroke="#333"/>
+<line x1="500" y1="24" x2="500" y2="166" stroke="#333"/>
+<g class="sans"><text x="44" y="62" font-size="28" font-weight="800" fill="#f7f7f2">📣 HMTI · Kominfo</text>
+<text x="44" y="100" font-size="19" fill="#c9c9c4">Divisi Kominfo Himpunan Mahasiswa</text>
+<text x="44" y="128" font-size="19" fill="#c9c9c4">Teknik Informatika, dua periode.</text>
+<rect x="44" y="144" width="150" height="30" rx="15" fill="#d92b26"/><text x="119" y="165" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">2 periode</text>
+<text x="544" y="62" font-size="28" font-weight="800" fill="#f7f7f2">🎬 Editing &amp; Motion</text>
+<text x="544" y="100" font-size="19" fill="#c9c9c4">Belajar editing video dan sesekali</text>
+<text x="544" y="128" font-size="19" fill="#c9c9c4">bikin motion graphic.</text></g>
+<g><rect x="856" y="128" width="104" height="40" rx="10" fill="#161616" stroke="#3d3d3d"/>
+<polygon points="890,138 890,158 908,148" fill="#d92b26" class="pulse"/>
+<g fill="#666"><rect x="916" y="136" width="8" height="24" rx="2"/><rect x="930" y="136" width="8" height="24" rx="2"/><rect x="944" y="136" width="8" height="24" rx="2"/></g></g></svg>
