@@ -51,4 +51,12 @@ Prinsipnya sederhana: bikin, uji, baru pamer. Kalau belum jalan, ya belum selesa
   <img src="assets/divider.svg" alt="" width="100%">
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pxlzee/pxlzee/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pxlzee/pxlzee/output/github-contribution-grid-snake.svg">
+    <img alt="Ular animasi memakan grafik kontribusi GitHub" src="https://raw.githubusercontent.com/pxlzee/pxlzee/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</p>
+
 <p align="center"><i>Mampir ke <a href="https://alfarizzi.cloud">alfarizzi.cloud</a> buat lihat karya-karyanya, atau intip <a href="https://github.com/pxlzee/pxlzee-lab">pxlzee-lab</a> buat lihat proses belajarnya.</i></p>
